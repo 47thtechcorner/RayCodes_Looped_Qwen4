@@ -1,0 +1,21 @@
+UNITED STATES SECURITIES AND EXCHANGE COMMISSION — FORM 10-K EXCERPT
+Registrant: Northstar Industrial Systems, Inc. (Ticker: NSTR)
+Fiscal Year Ended: September 30, 2026
+
+ITEM 1A. RISK FACTORS & DEBT COVENANTS
+
+1. Senior Secured Credit Facility & Leverage Covenants
+As of September 30, 2026, Northstar Industrial Systems, Inc. maintained $412.5 million in aggregate principal under its Senior Secured Revolving Credit Facility maturing November 15, 2027 (bearing SOFR + 275 bps). Under Section 7.11 of the Credit Agreement, the Company must maintain:
+- Consolidated Net Leverage Ratio: Not to exceed 4.25x as of any fiscal quarter-end. Current reported ratio is 3.88x.
+- Consolidated Interest Coverage Ratio: Minimum of 3.00x. Current reported ratio is 3.42x.
+A breach of either covenant without a 30-day cure waiver constitutes an Event of Default, permitting lenders to accelerate the $412.5 million principal.
+
+2. Subsidiary Guarantor Disclosure (Northstar EU GmbH)
+Northstar EU GmbH serves as a restricted guarantor subsidiary. Standalone FY2026 Adjusted EBITDA for Northstar EU GmbH is omitted from this condensed segment summary and is not separately disclosed in Note 14.
+
+3. Contingent Intellectual Property Litigation
+In March 2026, Meridian Robotics LLC filed suit in the U.S. District Court for the District of Delaware alleging infringement of two warehouse-routing patents. Meridian seeks unspecified compensatory damages and injunctive relief. Management cannot currently estimate a range of reasonably possible loss.
+
+4. Supply Chain Concentration
+Approximately 64% of custom servo controllers are sourced from a single tier-1 foundry in Penang, Malaysia. A 60-day disruption would delay Q1 FY2027 shipments by an estimated $28.0 million to $34.0 million in deferred revenue.
+

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SEC Risk &amp; Covenant Audit Dashboard</title>
+  <style>
+    :root { --bg: #070B12; --card: #0F172A; --border: rgba(148,163,184,0.2); --text: #F8FAFC; --muted: #94A3B8; --warn: #F59E0B; --ok: #10B981; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { background: var(--bg); color: var(--text); font-family: Inter, -apple-system, sans-serif; padding: 32px 24px; line-height: 1.55; }
+    .wrap { max-width: 1080px; margin: 0 auto; display: flex; flex-direction: column; gap: 20px; }
+    .panel { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 22px 24px; }
+    h1 { font-size: 25px; margin-bottom: 6px; }
+    .sub { color: var(--muted); font-size: 14.5px; }
+    .badge-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+    .badge { background: #1E293B; border: 1px solid var(--border); border-radius: 999px; padding: 5px 12px; font-size: 13px; font-weight: 600; }
+    .content-body h3 { font-size: 17px; color: #FDE68A; margin: 14px 0 6px; }
+    .content-body ul { padding-left: 20px; display: flex; flex-direction: column; gap: 6px; }
+    .content-body li { font-size: 14.5px; color: #E2E8F0; }
+    table { width: 100%; border-collapse: collapse; margin-top: 14px; }
+    th, td { padding: 12px 14px; border-bottom: 1px solid var(--border); text-align: left; font-size: 14px; }
+    th { background: #1E293B; color: #F8FAFC; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="panel">
+      <h1>SEC 10-K Risk &amp; Covenant Audit</h1>
+      <p class="sub">Zero-hallucination structured extraction via Looped Qwen4 (T=2)</p>
+      <div class="badge-row">
+        <span class="badge">Loop Depth: T=2</span>
+        <span class="badge">Tokens: 1,420</span>
+        <span class="badge">Decode Speed: 13.4 tok/s</span>
+      </div>
+    </section>
+
+    <section class="panel content-body">
+      <h3>Registrant: Northstar Industrial Systems, Inc. (NSTR) — FY2026</h3>
+      <table>
+        <thead>
+          <tr><th>Category</th><th>Extracted Metric / Clause</th><th>Status</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Senior Secured Facility</td><td>$412.5M principal, matures Nov 15, 2027 (SOFR + 275 bps)</td><td>Disclosed</td></tr>
+          <tr><td>Net Leverage Ratio</td><td>3.88x reported vs. 4.25x max covenant (30-day cure)</td><td>Compliant</td></tr>
+          <tr><td>Interest Coverage Ratio</td><td>3.42x reported vs. 3.00x min covenant</td><td>Compliant</td></tr>
+          <tr><td>Northstar EU GmbH EBITDA</td><td>Omitted from condensed summary and Note 14</td><td>NOT_DISCLOSED</td></tr>
+          <tr><td>Meridian Robotics LLC Suit</td><td>District of Delaware, two warehouse-routing patents</td><td>Loss Unquantified</td></tr>
+          <tr><td>Penang Foundry Exposure</td><td>64% servo controller sourcing; $28.0M–$34.0M 60-day impact</td><td>Material Risk</td></tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+</body>
+</html>
+

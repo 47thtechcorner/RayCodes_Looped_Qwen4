@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Repo Dependency &amp; Circular-Import Mapper</title>
+  <style>
+    :root { --bg: #070B12; --card: #0E1522; --border: rgba(148,163,184,0.18); --text: #F8FAFC; --muted: #94A3B8; --indigo: #6366F1; --rose: #F43F5E; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { background: var(--bg); color: var(--text); font-family: Inter, -apple-system, sans-serif; padding: 32px 24px; line-height: 1.55; }
+    .wrap { max-width: 1080px; margin: 0 auto; display: flex; flex-direction: column; gap: 20px; }
+    .panel { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 22px 24px; }
+    h1 { font-size: 25px; margin-bottom: 6px; }
+    .sub { color: var(--muted); font-size: 14.5px; }
+    .meta { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+    .pill { background: #141E30; border: 1px solid rgba(99,102,241,0.4); border-radius: 999px; padding: 5px 12px; font-size: 13px; font-weight: 600; }
+    .graph-box { background: #090F1A; border: 1px solid var(--border); border-radius: 12px; padding: 18px; margin-top: 12px; }
+    .analysis-body h3 { font-size: 17px; color: #C7D2FE; margin: 14px 0 6px; }
+    .analysis-body ul { padding-left: 20px; display: flex; flex-direction: column; gap: 6px; }
+    .analysis-body li { font-size: 14.5px; color: #E2E8F0; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="panel">
+      <h1>Repo Dependency &amp; Circular-Import Mapper</h1>
+      <p class="sub">Full-context module import tracing and cycle resolution</p>
+      <div class="meta">
+        <span class="pill">Modules Scanned: 5</span>
+        <span class="pill">Tokens: {{tokens_generated}}</span>
+        <span class="pill">Decode Speed: {{speed_tps}}</span>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Module Dependency Graph</h2>
+      <div class="graph-box">
+        {{svg_graph}}
+      </div>
+    </section>
+
+    <section class="panel analysis-body">
+      {{dependency_html}}
+    </section>
+  </main>
+</body>
+</html>
+
